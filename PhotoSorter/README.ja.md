@@ -6,6 +6,8 @@
 Celeron、メモリ8GBのPCで動きます。
 利用PCにPythonは不要です。
 
+<img src="../docs/images/photosorter.png" width="720" alt="sorting screen">
+
 ## 機能
 
 - 一時保存先（`TMPSAVE_PATH`）の写真を1枚ずつ表示します。

@@ -7,6 +7,10 @@
 利用者は「はい」を押すだけで、必要なソフトが開きます。
 AI（LLM）は使わず、決まったルールで判断します。
 
+<img src="../docs/images/photohub_menu.png" width="720" alt="main menu">
+
+<img src="../docs/images/photohub_guide.png" width="720" alt="phone connection guide">
+
 ## 会話の流れ
 
 画面の中央にロボット（初期名: せいりロボ）がいて、1回に1つだけ質問します。

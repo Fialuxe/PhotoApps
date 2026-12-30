@@ -1,11 +1,11 @@
 # PhotoSorter
-<img width="1100" height="750" alt="preview" src="https://github.com/user-attachments/assets/c54330fa-32d3-4275-b539-08e6c9fd2158" />
-
 
 [日本語](README.ja.md)
 
 A simple Windows app for sorting photos into folders with one click.
 It runs on low-end PCs (Celeron, 8 GB RAM) and needs no Python on the target PC.
+
+<img src="../docs/images/photosorter.png" width="720" alt="sorting screen">
 
 ## Features
 

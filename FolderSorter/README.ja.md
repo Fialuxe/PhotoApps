@@ -6,6 +6,10 @@
 Celeron、メモリ8GBのPCで動きます。
 利用PCにPythonは不要です。
 
+<img src="../docs/images/foldersorter_home.png" width="720" alt="folder list">
+
+<img src="../docs/images/foldersorter_sort.png" width="720" alt="sorting screen">
+
 ## 仕組み
 
 ```

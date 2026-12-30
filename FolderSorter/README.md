@@ -5,6 +5,10 @@
 A Windows app for sorting the photos in a folder into its subfolders.
 It runs on low-end PCs (Celeron, 8 GB RAM) and needs no Python on the target PC.
 
+<img src="../docs/images/foldersorter_home.png" width="720" alt="folder list">
+
+<img src="../docs/images/foldersorter_sort.png" width="720" alt="sorting screen">
+
 ## How it works
 
 ```

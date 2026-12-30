@@ -6,6 +6,10 @@ The single entry point for the three photo apps (STEP 1 to 3).
 It looks at the state of the PC and suggests one next action. The user only presses "Yes" and the right app opens.
 No AI (LLM) is used. It follows fixed rules.
 
+<img src="../docs/images/photohub_menu.png" width="720" alt="main menu">
+
+<img src="../docs/images/photohub_guide.png" width="720" alt="phone connection guide">
+
 ## Conversation
 
 A robot (default name: せいりロボ) stands at the center of the screen and asks one question at a time.

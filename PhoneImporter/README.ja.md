@@ -7,6 +7,8 @@ Androidスマホのカメラの写真と動画を、パソコンへコピーす�
 Celeron、メモリ8GBのPCで動きます。
 利用PCにPythonは不要です。
 
+<img src="../docs/images/phoneimporter.png" width="720" alt="import screen">
+
 ## 流れ
 
 1. アプリを起動します。

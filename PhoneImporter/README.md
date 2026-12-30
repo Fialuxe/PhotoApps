@@ -5,6 +5,8 @@
 A Windows app for copying camera photos and videos from an Android phone to the PC.
 It prepares photos for [FolderSorter](../FolderSorter). It runs on low-end PCs (Celeron, 8 GB RAM) and needs no Python on the target PC.
 
+<img src="../docs/images/phoneimporter.png" width="720" alt="import screen">
+
 ## Flow
 
 1. Start the app.
