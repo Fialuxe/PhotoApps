@@ -1,0 +1,6 @@
+PySide6-Essentials
+Pillow
+numpy
+pywin32; sys_platform == "win32"
+comtypes; sys_platform == "win32"
+pyinstaller

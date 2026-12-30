@@ -1,0 +1,4 @@
+PySide6-Essentials
+pywin32; sys_platform == "win32"
+comtypes; sys_platform == "win32"
+pyinstaller

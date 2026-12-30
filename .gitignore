@@ -1,0 +1,8 @@
+.venv/
+build_work/
+build_logs/
+release/
+__pycache__/
+*.py[cod]
+*/config/
+*/data/
